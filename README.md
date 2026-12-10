@@ -2,6 +2,31 @@
 
 В этой работе я реализовала алгоритм Евклида двумя способами, написала две сортировки и стек. Потом проверила их с помощью pytest и сравнила, как меняется время работы сортировок на разных списках.
 
+## Структура проекта
+
+```text
+laba4-python/
+├── src/
+│   ├── __init__.py
+│   ├── gcd.py
+│   ├── sorting.py
+│   ├── structures.py
+│   ├── generator.py
+│   ├── benchmark.py
+│   └── constants.py
+├── tests/
+│   ├── __init__.py
+│   ├── test_gcd.py
+│   ├── test_sorting.py
+│   ├── test_structures.py
+│   └── test_generator.py
+├── .gitignore
+├── .pre-commit-config.yaml
+├── pyproject.toml
+├── uv.lock
+└── README.md
+```
+
 ## Что есть в проекте
 
 | Файл | Что в нём |
